@@ -1,2 +1,7 @@
-# Minha Biblioteca v0.1.1 — laboratório
-Publique index.html na raiz de um repositório público vazio no GitHub Pages (Settings > Pages > Deploy from a branch > main / root). Abra o endereço HTTPS diretamente no Safari. Não publique a planilha nem dados pessoais. O teste não grava no Apps Script. Requer internet para carregar ZXing e consultar BrasilAPI. Permita câmera. Desmarque consulta automática para testar apenas o leitor. Aponte para EAN-13 dos livros. O mesmo código é suprimido por quatro segundos. Exporte JSON ao final. As quatro consultas independentes podem sofrer bloqueio CORS, limites ou indisponibilidade; erros são exibidos separadamente. Não é um cadastro definitivo. Teste físico e APIs ainda não homologados.
+# Minha Biblioteca v0.1.2
+Substitua index.html na raiz do GitHub Pages. Abra no Safari, recarregue a página. Não altera Sheets ou Apps Script. Teste os mesmos 10 ISBNs, depois 20 novos.
+- Câmera: seleção de dispositivo após autorização, tentativa de foco contínuo se anunciado, zoom se disponível, resolução ideal 1920×1080. O Safari pode não expor foco ou lentes; não há garantia de macro.
+- Resultados: ficha consolidada, capa retornada ou tentativa por ISBN na Open Library, diagnóstico recolhido. Confira autoria, ano, formato e imagem; a CBL pode misturar colaboradores e autores. Não há cadastro definitivo.
+- Consultas simultâneas, limite de 5 s por provedor, cache da sessão e deduplicação de requisições em andamento. O mesmo ISBN consecutivo não gera novo evento de scan até ler outro ISBN ou recarregar (laboratório, não cadastro de exemplares).
+- Exportação JSON inclui diagnóstico da câmera. Nenhum dado gravado na base definitiva.
+- Validação local: sintaxe JS; execução real e imagens dependem da homologação no iPhone.
